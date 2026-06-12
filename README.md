@@ -1,24 +1,13 @@
-# README
+# Quick Repro for a potential alchemy bug
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## steps to repro
 
-Things you may want to cover:
+- check out
+- set up
+- go to `/admin/languages/sort`
 
-* Ruby version
+-> this throws an error that a particular route could not be found. In the context of the full rails app, this route exists. In the context of the Alchemy engine, it does not.
 
-* System dependencies
+## Test
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+To make the repro easier, just run `rails test` which runs a functional test against said controller action

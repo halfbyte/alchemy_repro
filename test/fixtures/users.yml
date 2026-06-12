@@ -1,0 +1,5 @@
+admin:
+  login: admin
+  email: admin@example.com
+  alchemy_roles:
+    - admin
