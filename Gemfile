@@ -67,4 +67,4 @@ end
 
 gem "alchemy_cms", "~> 8.2"
 
-gem "alchemy-devise", "~> 8.2"
+gem "alchemy-devise", "~> 8.3"
